@@ -1,0 +1,15 @@
+C:\Users\Guilherme\desktop\codes\SimuladorCaixaEletronico\bin\Debug\net9.0\SimuladorCaixaEletronico.exe
+C:\Users\Guilherme\desktop\codes\SimuladorCaixaEletronico\bin\Debug\net9.0\SimuladorCaixaEletronico.deps.json
+C:\Users\Guilherme\desktop\codes\SimuladorCaixaEletronico\bin\Debug\net9.0\SimuladorCaixaEletronico.runtimeconfig.json
+C:\Users\Guilherme\desktop\codes\SimuladorCaixaEletronico\bin\Debug\net9.0\SimuladorCaixaEletronico.dll
+C:\Users\Guilherme\desktop\codes\SimuladorCaixaEletronico\bin\Debug\net9.0\SimuladorCaixaEletronico.pdb
+C:\Users\Guilherme\desktop\codes\SimuladorCaixaEletronico\obj\Debug\net9.0\SimuladorCaixaEletronico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Guilherme\desktop\codes\SimuladorCaixaEletronico\obj\Debug\net9.0\SimuladorCaixaEletronico.AssemblyInfoInputs.cache
+C:\Users\Guilherme\desktop\codes\SimuladorCaixaEletronico\obj\Debug\net9.0\SimuladorCaixaEletronico.AssemblyInfo.cs
+C:\Users\Guilherme\desktop\codes\SimuladorCaixaEletronico\obj\Debug\net9.0\SimuladorCaixaEletronico.csproj.CoreCompileInputs.cache
+C:\Users\Guilherme\desktop\codes\SimuladorCaixaEletronico\obj\Debug\net9.0\SimuladorCaixaEletronico.sourcelink.json
+C:\Users\Guilherme\desktop\codes\SimuladorCaixaEletronico\obj\Debug\net9.0\SimuladorCaixaEletronico.dll
+C:\Users\Guilherme\desktop\codes\SimuladorCaixaEletronico\obj\Debug\net9.0\refint\SimuladorCaixaEletronico.dll
+C:\Users\Guilherme\desktop\codes\SimuladorCaixaEletronico\obj\Debug\net9.0\SimuladorCaixaEletronico.pdb
+C:\Users\Guilherme\desktop\codes\SimuladorCaixaEletronico\obj\Debug\net9.0\SimuladorCaixaEletronico.genruntimeconfig.cache
+C:\Users\Guilherme\desktop\codes\SimuladorCaixaEletronico\obj\Debug\net9.0\ref\SimuladorCaixaEletronico.dll
